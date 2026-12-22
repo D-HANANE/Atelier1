@@ -1,0 +1,18 @@
+{
+  "source": "hcp_note",
+  "batch_id": "hcp_note-20261118",
+  "files": [
+    {
+      "name": "IPC_2026-09_Fr.pdf",
+      "url": "http://127.0.0.1:8765/hcp/notes/files/IPC_2026-09_Fr.pdf",
+      "size": 202992,
+      "sha256": "cac94ddeb3687c6166f2ed1dae00364f7f3261e7a0261241d972f63ccc8d7b70"
+    },
+    {
+      "name": "IPC_2026-09_Ar.pdf",
+      "url": "http://127.0.0.1:8765/hcp/notes/files/IPC_2026-09_Ar.pdf",
+      "size": 229637,
+      "sha256": "fa3c92434af3689a85683af9f640f8fff165ebe2037f11d42deee8bec37ba86e"
+    }
+  ]
+}

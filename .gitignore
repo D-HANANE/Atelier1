@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Variables sensibles
+.env
+.env.*
+
+# Données générées
+data/
+landing/
+quarantine/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.db
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# dbt
+target/
+dbt_packages/

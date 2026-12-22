@@ -1,0 +1,18 @@
+{
+  "source": "bam",
+  "batch_id": "bam-20261113",
+  "files": [
+    {
+      "name": "cours_20261113.json",
+      "url": "http://127.0.0.1:8765/bam/cours/Version1/api/CoursVirement?date=2026-11-13",
+      "size": 709,
+      "sha256": "c8277cf0d62604909c1965c523c19e4987fef76f1509c435c41f140fe0eed939"
+    },
+    {
+      "name": "courbe_20261113.json",
+      "url": "http://127.0.0.1:8765/bam/mo/Version1/api/CourbeBDT?dateCourbe=2026-11-13",
+      "size": 1475,
+      "sha256": "b64453cd5466b318f0b1f3bf12624a815e8dcabb3ba8d74b5a83ea70ad3569e1"
+    }
+  ]
+}

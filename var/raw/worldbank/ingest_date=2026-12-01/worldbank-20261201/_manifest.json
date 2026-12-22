@@ -1,0 +1,66 @@
+{
+  "source": "worldbank",
+  "batch_id": "worldbank-20261201",
+  "files": [
+    {
+      "name": "NY.GDP.MKTP.KD.ZG_p001.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2010%3A2025&per_page=50&page=1",
+      "size": 12028,
+      "sha256": "985246628ca9d149a518f8a72d25109175db2af031561dce4004d56df9ce21f3"
+    },
+    {
+      "name": "NY.GDP.MKTP.KD.ZG_p002.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2010%3A2025&per_page=50&page=2",
+      "size": 11040,
+      "sha256": "ee47fa6104d95b3bef6f01992d660a6d4f718a08de749ebb4b86e7607036a104"
+    },
+    {
+      "name": "FP.CPI.TOTL.ZG_p001.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/FP.CPI.TOTL.ZG?format=json&date=2010%3A2025&per_page=50&page=1",
+      "size": 12683,
+      "sha256": "1c1ab67a6b603029226c3d14142ef34f2b1ad6ce4bc56b7e4306dce6e94a47c2"
+    },
+    {
+      "name": "FP.CPI.TOTL.ZG_p002.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/FP.CPI.TOTL.ZG?format=json&date=2010%3A2025&per_page=50&page=2",
+      "size": 11625,
+      "sha256": "ef924994729fcde4763e036ea690a81f6010177f6846562288d6d2370e92689b"
+    },
+    {
+      "name": "SL.UEM.TOTL.ZS_p001.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/SL.UEM.TOTL.ZS?format=json&date=2010%3A2025&per_page=50&page=1",
+      "size": 13628,
+      "sha256": "f773595f78a1cabf5c3379b5089286266572655062328858d73f14b08f720c9a"
+    },
+    {
+      "name": "SL.UEM.TOTL.ZS_p002.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/SL.UEM.TOTL.ZS?format=json&date=2010%3A2025&per_page=50&page=2",
+      "size": 12539,
+      "sha256": "9984aef26c836114ba338b090f7372c4218183947cabcf133f52b79ca96e5362"
+    },
+    {
+      "name": "BN.CAB.XOKA.GD.ZS_p001.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2010%3A2025&per_page=50&page=1",
+      "size": 12708,
+      "sha256": "414bce0cef7e628bb22454f0c536b8c85dd49205ddd6e3b0e38857fa27ea0d71"
+    },
+    {
+      "name": "BN.CAB.XOKA.GD.ZS_p002.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2010%3A2025&per_page=50&page=2",
+      "size": 11683,
+      "sha256": "94884cdf74c2210d048a2370349fdf1b0fadfacd4d42e3a6b4e8687e0f5abe0b"
+    },
+    {
+      "name": "NE.EXP.GNFS.ZS_p001.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/NE.EXP.GNFS.ZS?format=json&date=2010%3A2025&per_page=50&page=1",
+      "size": 12636,
+      "sha256": "7d81a2b57f54f67463c000ee43a4aa1c4c9f923a74df2f3362f1b993000c5338"
+    },
+    {
+      "name": "NE.EXP.GNFS.ZS_p002.json",
+      "url": "http://127.0.0.1:8765/worldbank/v2/country/MAR;TUN;EGY;JOR;TUR;ZAF/indicator/NE.EXP.GNFS.ZS?format=json&date=2010%3A2025&per_page=50&page=2",
+      "size": 11768,
+      "sha256": "fcece743ae283e766d811a0dbb5a5750909e24ab7733912b497dc5de07238846"
+    }
+  ]
+}
